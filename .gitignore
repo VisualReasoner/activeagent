@@ -1,0 +1,38 @@
+# Data (large, not tracked)
+data/
+*.dicom
+*.dcm
+
+# Results (regenerable)
+results/
+
+# But keep paper figures
+!results/paper_figures/
+
+# Environment
+.env
+__pycache__/
+*.pyc
+*.pyo
+.Python
+env/
+venv/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Model weights (regenerable)
+*.npz
+
+# Cached parses (regenerated)
+parsed_vignettes.json
+olives_candidates.json
+olives_biomarker_stats.json
